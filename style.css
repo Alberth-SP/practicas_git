@@ -35,3 +35,9 @@ button:hover {
     color: black;
     border-radius: 5px;
 }
+#btns{
+    padding: 10px;
+    background-color: #e1f84b;
+    color: black;
+    border-radius: 5px;
+}
